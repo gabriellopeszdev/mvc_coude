@@ -1,0 +1,60 @@
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+}
+
+/* Container de Autenticação 3D / Animação */
+.auth-wrapper {
+    perspective: 1000px;
+    width: 100%;
+    max-width: 480px;
+    margin: 5% auto;
+}
+
+.auth-card {
+    position: relative;
+    width: 100%;
+    margin: 0 auto;
+    transition: transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    transform-style: preserve-3d;
+}
+
+/* Quando estiver no estado 'show-register', roda o card 180 graus */
+.auth-wrapper.show-register .auth-card {
+    transform: rotateY(180deg);
+}
+
+.auth-form-side {
+    position: absolute;
+    width: 100%;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    padding: 2.5rem;
+}
+
+/* Frente do card: Login */
+.auth-login {
+    z-index: 2;
+    transform: rotateY(0deg);
+}
+
+/* Verso do card: Registro */
+.auth-register {
+    transform: rotateY(180deg);
+}
+
+/* Ajustes visuais Bootstrap extras */
+.form-control:focus {
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.15);
+    border-color: #86b7fe;
+}
+.btn-primary {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(13, 110, 253, 0.3);
+}

@@ -1,0 +1,15 @@
+{
+    "name": "lopee/mvc_coude",
+    "autoload": {
+        "psr-4": {
+            "Lopee\\MvcCoude\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "gabriellopeszdev",
+            "email": "lpbiel4@gmail.com"
+        }
+    ],
+    "require": {}
+}

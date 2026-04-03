@@ -1,0 +1,21 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "composer dump-autoload",
+			"type": "shell",
+			"command": "composer dump-autoload",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "composer dump-autoload",
+			"type": "shell",
+			"command": "composer dump-autoload",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
